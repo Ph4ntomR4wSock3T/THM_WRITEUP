@@ -1,6 +1,12 @@
 # 🔍 R4wSock3T Discover
 
 Un outil léger et rapide de découverte d'hôtes sur le réseau local via le protocole **ARP** (inspiré de `netdiscover`), développé en Python avec **Scapy** et **Rich**.
+<br><br>
+
+
+!['image'](apercu.png)
+<br><br>
+
 
 ## ✨ Fonctionnalités
 
