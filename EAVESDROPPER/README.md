@@ -22,7 +22,7 @@ Download the attached file :
 
 ### NMAP RESULT 
 
-![...](IMAGES/sshconn.png)
+![...](IMAGES/scan.png)
 
 
 ### CONNEXION SSH 
