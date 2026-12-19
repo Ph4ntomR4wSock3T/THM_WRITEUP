@@ -182,3 +182,11 @@ env
 !['image'](IMAGES/12.png)
 
 **Escalade de privilèges terminée.**
+
+
+REPONSE :
+root.txt : **9a0b2b618bef9bfa7ac28c1353d9f318**
+user.txt : **c8421899aae571f7af486492b71a8ab7**
+Where was user.txt found? : **/media/usb**
+What CMS was Billy using? : **wordpress**
+What version of the above CMS was being used? : **5.0**
