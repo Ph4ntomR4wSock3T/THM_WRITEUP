@@ -8,6 +8,7 @@
 | [BLOG](./BLOG/) | Web / Linux |
 | [BreakingRSA](./BREAKINGRSA/) | Cryptography |
 | [Eavesdropper](./EAVESDROPPER/) | Network Analysis |
+| [Mayhem](./MAYHEM) | Network Analysis |
 | [Hamlet](./HAMLET/) | Linux / Security |
 | [Shrek](./SHREK/) | Linux |
 | [The Return of the Yeti](./THE_RETURN_OF_THE_YETI/) | Linux |
