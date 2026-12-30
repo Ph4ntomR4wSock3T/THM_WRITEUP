@@ -5,11 +5,12 @@
 | Room | Category |
 |---|---|
 | [Binary Heaven](./BINARY-HEAVEN/) | Binary Exploitation |
-| [BLOG](./BLOG/) | Web / Linux |
+| [Reversing Elf](./REVERSING_ELF/) | Binary Exploitation |
 | [BreakingRSA](./BREAKINGRSA/) | Cryptography |
 | [Eavesdropper](./EAVESDROPPER/) | Network Analysis |
-| [Mayhem](./MAYHEM) | Network Analysis |
+| [Mayhem](./MAYHEM/) | Network Analysis |
 | [Hamlet](./HAMLET/) | Linux / Security |
+| [BLOG](./BLOG/) | Web / Linux |
 | [Shrek](./SHREK/) | Linux |
 | [The Return of the Yeti](./THE_RETURN_OF_THE_YETI/) | Linux |
 | [The Waiting Room](./THE_WAITING_ROOM/) | Linux |
