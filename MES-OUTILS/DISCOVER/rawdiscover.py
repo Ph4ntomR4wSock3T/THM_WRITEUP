@@ -1,4 +1,5 @@
 import os
+import ctypes
 import sys
 import argparse
 import threading
@@ -29,6 +30,15 @@ table.add_column("MAC",justify="center")
 table.add_column("INDENTIFIANT",justify="center")
 
 
+def verif_priv():
+	try:
+		is_admin = ctypes.windll.shell32.IsUserAnAdmin() != 0
+	except AttributeError:
+		is_admin = os.geteuid() == 0
+	if not is_admin:
+		print("Veuillez executer ce script en tant que root || Administrator")
+		sys.exit(1)
+verif_priv()
 
 def verification(fichier):
 	if not fichier:
@@ -76,7 +86,7 @@ except KeyboardInterrupt:
 finally:
 	console.print("[bold yellow] [*] Scan Arreter [/bold yellow]")
 	if fichier : 
-		with open(fichier,"w") as f:
+		with open(fichier,"w",encoding="utf-8") as f:
 			json.dump(resultats,f,indent = 4,ensure_ascii=False)
 			console.print(f"[bold green] [+] {len(resultats)} Appareils enregistre dans {fichier} [/bold green] ")
 			
