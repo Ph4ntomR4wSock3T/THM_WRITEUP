@@ -7,6 +7,7 @@
 | [Binary Heaven](./BINARY-HEAVEN/) | Binary Exploitation |
 | [Reversing Elf](./REVERSING_ELF/) | Binary Exploitation |
 | [BreakingRSA](./BREAKINGRSA/) | Cryptography |
+| [Chrome](./CHROME/) | Digital Forensics |
 | [Eavesdropper](./EAVESDROPPER/) | Network Analysis |
 | [Mayhem](./MAYHEM/) | Network Analysis |
 | [Hamlet](./HAMLET/) | Linux / Security |
